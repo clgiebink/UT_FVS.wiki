@@ -1,0 +1,20 @@
+1. prac.R - 
+2. AnnualizeDBH.R - 
+3. new_rwl.R -
+4. MissingDBH.R - 
+5. CCF.R - 
+6. BAL - 
+7. CR - 
+8. PRISM - 
+9. (clim-growth.R) - 
+10. solrad.R - 
+11. explor_calcov.R - 
+12. glmm_data.R - 
+13. glmm_df.R - 
+14. glmm_pp.R - 
+15. glmm_es.R - 
+16. vis_mod_.R - 
+17. Diagnostics.R - 
+18. effects.R - 
+19. validation.R - 
+
