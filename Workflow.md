@@ -1,11 +1,11 @@
-1. prac.R - 
-2. AnnualizeDBH.R - 
-3. new_rwl.R -
-4. MissingDBH.R - 
-5. CCF.R - 
-6. BAL - 
-7. CR - 
-8. PRISM - 
+1. prac.R - Use to merge tree ring and forest inventory metadata; creates data set of trees stacked with growth year and corresponding ring width value.
+2. new_rwl.R - Use if adding new ring width data from rwl files. Merge output with previous data set in AnnualizeDBH.R.
+3. AnnualizeDBH.R - Make sure to merge new data. Back calculates DBH using ring width values.
+4. MissingDBH.R - Other trees on plot are required for density calculations. Need to back calculate these as well. Use BAR from annualized data set to back calculate first by plot and species and then by species. Includes justification of method.
+5. CCF.R - Compute crown competition factor on the plot (stand CCF) and subplot (PCCF) level.
+6. BAL - Compute basal area of trees larger than the subject tree.
+7. CR - Compute crown ratio using the Weibull distribution.
+8. PRISM - Get climate data.
 9. (clim-growth.R) - 
 10. solrad.R - 
 11. explor_calcov.R - 
