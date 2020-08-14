@@ -5,7 +5,7 @@ Make the data set:
 4. **MissingDBH.R** - Other trees on plot are required for density calculations. Need to back calculate these as well. Use BAR from annualized data set to back calculate first by plot and species and then by species. Includes justification of method.
 5. **CCF.R** - Compute crown competition factor on the plot (stand CCF) and subplot (PCCF) level.
 6. **BAL.R** - Compute basal area of trees larger than the subject tree.
-7. **CR.R** - Compute crown ratio using the Weibull distribution. FVS restricts crown ratio change to 1% (bound). Also contains validation of crown ratio estimation with Weibull distribution and gets crown ratio change from FVS treelist output.
+7. **CR.R** - Compute crown ratio using the Weibull distribution. FVS restricts crown ratio change to 1% (bound).
 8. **solrad.R** - Compute single radiation parameter. There are two methods: Swift method and using the r package - `solrad` - to get direct radiation. The Swift method is not working, so we use the solrad package.
 9. **PRISM.R** - Extract [PRISM climate data](http://www.prism.oregonstate.edu/) for each tree. Total monthly precipitation and average monthly maximum and minimum temperature as well as 30 year climate normals were downloaded.
 10. **glmm_data.R** - Join tree and climate data. Fix trees in which site species associated with site index (SICOND) doesn't match species code. Calculate seasonal climate variables for each species based on clim-growth.R results.
