@@ -1,1 +1,2 @@
+Based on available data, several growth models, parameterized using tree-ring data and including climate sensitivities, were created for three species (ponderosa pine, Douglas-fir, and Engelmann spruce).
 Describe models.
