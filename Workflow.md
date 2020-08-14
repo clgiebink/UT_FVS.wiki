@@ -11,14 +11,14 @@ Make the data set:
 10. glmm_data.R - Join tree and climate data. Fix trees in which site species associated with site index (SICOND) doesn't match species code. Calculate seasonal climate variables for each species based on clim-growth.R results.
 
 Make the models:
-10. clim-growth.R - Use dendrochronolgy r packages - `dplR` and `treeclim` - to determine significant climate variables determining growth for each focal species. Input is data_all.Rdata from glmm_data.R.
-12. glmm_df.R - Make data frame for Douglas fir growth model. Determine which climate variables to use in model selection.
-13. glmm_pp.R - Make data frame for ponderosa pine growth model. Determine which climate variables to use in model selection.
-14. glmm_es.R - Make data frame for Engelmann spruce growth model. Determine which climate variables to use in model selection.
+1. clim-growth.R - Use dendrochronolgy r packages - `dplR` and `treeclim` - to determine significant climate variables determining growth for each focal species. Input is data_all.Rdata from glmm_data.R.
+2. glmm_df.R - Make data frame for Douglas fir growth model. Determine which climate variables to use in model selection.
+3. glmm_pp.R - Make data frame for ponderosa pine growth model. Determine which climate variables to use in model selection.
+4. glmm_es.R - Make data frame for Engelmann spruce growth model. Determine which climate variables to use in model selection.
 
 Assess the models:
-15. vis_mod_.R - 
-16. Diagnostics.R - 
-17. effects.R - 
-18. validation.R - 
+1. vis_mod_.R - 
+2. Diagnostics.R - 
+3. effects.R - 
+4. validation.R - 
 
