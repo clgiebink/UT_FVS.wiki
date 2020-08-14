@@ -7,9 +7,9 @@ Scripts:
 6. BAL.R - Compute basal area of trees larger than the subject tree.
 7. CR.R - Compute crown ratio using the Weibull distribution. There are two methods: 1) estimate crown ratio with the Weibull distribution (unbound) and 2) restrict crown ratio change to 1% (bound). Also contains validation of crown ratio estimation with Weibull distribution and gets crown ratio change from FVS treelist output.
 8. solrad.R - Compute single radiation parameter. There are two methods: Swift method and using the r package - `solrad` - to get direct radiation. The Swift method is not working, so we use the solrad package.
-9. [PRISM.R](http://www.prism.oregonstate.edu/) - Extract climate data for each tree. Total monthly precipitation and average monthly maximum and minimum temperature as well as 30 year climate normals were downloaded.
-10. clim-growth.R - Use dendrochronolgy r packages - `dplR` and `treeclim` - to determine significant climate variables determining growth
-11. glmm_data.R - 
+9. PRISM.R - Extract [PRISM climate data](http://www.prism.oregonstate.edu/) for each tree. Total monthly precipitation and average monthly maximum and minimum temperature as well as 30 year climate normals were downloaded.
+10. glmm_data.R - 
+10. clim-growth.R - Use dendrochronolgy r packages - `dplR` and `treeclim` - to determine significant climate variables determining growth for each focal species.
 12. glmm_df.R - 
 13. glmm_pp.R - 
 14. glmm_es.R - 
