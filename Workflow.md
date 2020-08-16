@@ -12,12 +12,12 @@ Make the data set:
 
 Make the models:
 1. **clim-growth.R** - Use dendrochronolgy r packages - `dplR` and `treeclim` - to determine significant climate variables determining growth for each focal species. Input is data_all.Rdata from glmm_data.R.
-2. **glmm_df.R** - Make data frame for Douglas fir growth model. Determine which climate variables to use in model selection.
- a. **Douglas fir.Rmd** -
-3. **glmm_pp.R** - Make data frame for ponderosa pine growth model. Determine which climate variables to use in model selection.
- a. **Ponderosa_pine.Rmd** - 
-4. **glmm_es.R** - Make data frame for Engelmann spruce growth model. Determine which climate variables to use in model selection.
- a. **E_spruce.Rmd** -
+2. **glmm_df.R** - Make data frame for Douglas fir growth model. Explore. Determine which climate variables to use in model selection.
+3. **Douglas fir.Rmd** - Picks up where the Douglas fir script leaves off. Finish model building, selection and interpretation.
+4. **glmm_pp.R** - Make data frame for ponderosa pine growth model. Explore. Determine which climate variables to use in model selection.
+5. **Ponderosa_pine.Rmd** - Picks up where the ponderosa pine script leaves off. Finish model building, selection and interpretation. 
+6. **glmm_es.R** - Make data frame for Engelmann spruce growth model. Explore. Determine which climate variables to use in model selection.
+7. **E_spruce.Rmd** - Picks up where the Englemann spruce script leaves off. Finish model building, selection and interpretation.
 
 Assess the models:
 1. **vis_mod_.R** - 
