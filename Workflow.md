@@ -20,8 +20,5 @@ Make the models:
 7. **E_spruce.Rmd** - Picks up where the Englemann spruce script leaves off. Finish model building, selection and interpretation.
 
 Assess the models:
-1. **vis_mod_.R** - 
-2. **Diagnostics.R** - 
-3. **effects.R** - 
-4. **validation.R** - 
+1. **validation.R** - 
 
